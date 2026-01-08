@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dropout Prediction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>AI-Based Student Dropout Prediction</h2>
+
+    <form action="/predict" method="post">
+        <input type="number" name="attendance" placeholder="Attendance %" required>
+        <input type="number" name="marks" placeholder="Marks %" required>
+        <input type="number" name="family_income" placeholder="Family Income" required>
+        <input type="number" name="stress_level" placeholder="Stress Level (1-5)" required>
+        <input type="number" name="backlogs" placeholder="No. of Backlogs" required>
+
+        <button type="submit">Predict</button>
+    </form>
+</body>
+</html>
